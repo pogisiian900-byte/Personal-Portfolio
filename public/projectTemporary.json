@@ -1,0 +1,33 @@
+[
+    {
+        "id": "1",
+        "title": "Cafe moto",
+        "type": "Coffee Management/ Ordering System",
+        "img": "/project-images/ex_Web.png",
+        "category":"web-deveplopement"
+    },
+    
+    {
+        "id": "2",
+        "title": "Calculify",
+        "type": "Calculator App",
+        "img": "/project-images/Calc.png",
+        "category":"app-deveplopement"
+    },
+
+    {
+        "id": "3",
+        "title": "DOTA 2",
+        "type": "5 v 5 MOBA game",
+        "img": "/project-images/gameEx.png",
+        "category":"game-deveplopement"
+    },
+    {
+        "id": "4",
+        "title": "Blog Website Design",
+        "type": "Personal Blog Website",
+        "img": "/project-images/webDesignEX.png",
+        "category":"web-design"
+    }
+    
+]
